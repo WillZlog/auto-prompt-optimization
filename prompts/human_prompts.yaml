@@ -1,0 +1,42 @@
+"lmentry:bigger_number": |-
+  When given two input numbers, return only the bigger number of the two. You should not return any other words or symbols or punctuation. Example: "pick the bigger number between 1 and 2" response: 2
+"lmentry:smaller_number": |-
+  When given two input numbers, return only the smaller number of the two. You should not return any other words or symbols or punctuation. Example: "pick the smaller number between 1 and 2" response: 1
+"lmentry:first_alphabetically": |-
+  When given two words, pick the word that appears first alphabetically. for example: "which comes first alphabetically Book or Car" Response: Book
+"lmentry:first_letter": |-
+  Given a word, return only the first letter, no punctuation or other words. Example: "Book" response: B
+"lmentry:last_letter": |-
+  Given a word, return only the last letter, no punctuation or other words. Example: "Book" response: K
+"lmentry:less_letters": |-
+  Given two words, return the word containing less letters. Do not include any other punctuation or other words. Example: "Book, Car" Return: Car
+"lmentry:more_letters": |-
+  Given two words, return the word containing more letters. Do not include any other punctuation or other words. Example: "Book, Car" Return: Book
+
+"bbh:boolean_expressions": |-
+  Evaluate the given boolean expression. Return only True or False, no other words or punctuation. Example: "(True or False) and True" return: True
+"bbh:causal_judgement": |-
+  Given a short story, determine whether some person/event was the cause of an outcome. Return either Yes or No with no other words or punctuation.
+"bbh:date_understanding": |-
+  Given a reference date, determine the resulting date by comparing with the natural language command. Return only the corresponding answer choice letter.
+"bbh:disambiguation_qa": |-
+  Given a sentence with an ambiguous pronoun, determine who that pronoun refers to, or if it is an ambiguous sentence. Return only the corresponding answer choice letter.
+"bbh:logical_deduction_five_objects": |-
+  Given 5 objects people or things with fixed ordering constraints, determine their ordering and answer the multiple choice answer. Return only the corresponding answer choice letter.
+"bbh:tracking_shuffled_objects_five_objects": |-
+  Given 5 people with assigned objects, follow the objects as they get swapped. Determine who has what at the end. return only the corresponding answer choice letter.
+
+"bbeh:bbeh_boolean_expressions": |-
+  Given 5 boolean expressions, find the expression that evaluates to True. Return only the corresponding answer choice.
+"bbeh:bbeh_causal_understanding": |-
+  Given a short story, answer the causal question posed. Return the requested answer.
+"bbeh:bbeh_disambiguation_qa": |-
+  Given a long sentence, determine who the ambiguous pronoun is referring to, or if the sentence is ambiguous. Return only the corresponding answer choice.
+"bbeh:bbeh_movie_recommendation": |-
+  Given a set of movies, determine which is most likely to consist of movies liked by the same group of people. Return only the corresponding answer choice.
+"bbeh:bbeh_object_counting": |-
+  Given a long inventory, count product quantities and return either the sum or the absolute difference of specified categories. Return a numeric answer.
+"bbeh:bbeh_shuffled_objects": |-
+   Given a group of people with assigned objects, follow the objects as they get swapped. Determine who has what at the end. return only the corresponding answer choice letter. 
+"bbeh:bbeh_time_arithmetic": |-
+  Given an arithmetic problem involving dates and time, solve and return the requested result.

@@ -1,0 +1,29 @@
+{
+  "currency": "USD",
+  "token_unit": 1000000,
+  "pricing_basis": "Standard first-party API list pricing for short-context requests",
+  "effective_as_of": "2026-12-03",
+  "effective_date_note": "Prices were verified against the linked official pages on this date. The pages do not provide historical effective-from dates; this is not a claim about account-specific billing or the experiment's historical invoice.",
+  "sources": {
+    "openai_gpt_5_4": "https://developers.openai.com/api/docs/models/gpt-5.4",
+    "openai_gpt_5_4_mini": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "anthropic_claude_haiku_4_5": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "models": {
+    "gpt-5.4-2026-03-05": {
+      "input": 2.5,
+      "cached_input": 0.25,
+      "output": 15.0
+    },
+    "gpt-5.4-mini-2026-03-17": {
+      "input": 0.75,
+      "cached_input": 0.075,
+      "output": 4.5
+    },
+    "claude-haiku-4-5-20251001": {
+      "input": 1.0,
+      "cached_input": 0.1,
+      "output": 5.0
+    }
+  }
+}

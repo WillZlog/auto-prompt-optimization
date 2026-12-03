@@ -1,0 +1,108 @@
+study_id: prompt-optimization-lmentry-bbh-bbeh-openai-optimizer-v2
+seed: 20260814
+
+paths:
+  benchmark_root: ../data/benchmarks
+  output_root: ../results/runs
+  human_prompts: ../prompts/human_prompts.yaml
+
+models:
+  targets:
+    openai:
+      provider: openai
+      model: gpt-5.4-2026-03-05
+      api_key_env: OPENAI_API_KEY
+      temperature: 0.0
+      send_temperature: true
+      reasoning_effort: none
+      verbosity: low
+      max_output_tokens: 4096
+      max_concurrency: 5
+
+    anthropic:
+      provider: anthropic
+      model: claude-haiku-4-5-20251001
+      api_key_env: ANTHROPIC_API_KEY
+      temperature: 0.0
+      send_temperature: true
+      max_output_tokens: 4096
+      max_concurrency: 5
+
+  optimizer:
+    key: openai_optimizer
+    provider: openai
+    model: gpt-5.4-mini-2026-03-17
+    api_key_env: OPENAI_API_KEY
+    temperature: 1.0
+    send_temperature: true
+    reasoning_effort: none
+    verbosity: low
+    max_output_tokens: 2048
+    max_concurrency: 1
+
+protocol:
+  development_examples: 15
+  test_examples: 70
+  ape_candidates: 15
+  opro_candidates: 15
+
+
+  optimizer_context_examples: 15
+  optimizer_max_chars_per_example: 8000
+  opro_history_max_chars: 100000
+  maximum_prompt_chars: 4000
+
+  lmentry_scoring: official
+  stratify_lmentry_templates: true
+
+retry:
+  max_attempts: 3
+  base_delay_seconds: 2
+  max_delay_seconds: 30
+
+tasks:
+  # LMentry (7)
+  - benchmark: lmentry
+    name: bigger_number
+  - benchmark: lmentry
+    name: smaller_number
+  - benchmark: lmentry
+    name: first_alphabetically
+  - benchmark: lmentry
+    name: first_letter
+  - benchmark: lmentry
+    name: last_letter
+  - benchmark: lmentry
+    name: less_letters
+  - benchmark: lmentry
+    name: more_letters
+
+  # BIG-Bench Hard (6)
+  - benchmark: bbh
+    name: boolean_expressions
+  - benchmark: bbh
+    name: causal_judgement
+  - benchmark: bbh
+    name: date_understanding
+  - benchmark: bbh
+    name: disambiguation_qa
+  - benchmark: bbh
+    name: logical_deduction_five_objects
+  - benchmark: bbh
+    name: tracking_shuffled_objects_five_objects
+
+  # BIG-Bench Extra Hard (7)
+  - benchmark: bbeh
+    name: bbeh_boolean_expressions
+  - benchmark: bbeh
+    name: bbeh_causal_understanding
+  - benchmark: bbeh
+    name: bbeh_disambiguation_qa
+  - benchmark: bbeh
+    name: bbeh_movie_recommendation
+  - benchmark: bbeh
+    name: bbeh_object_counting
+  - benchmark: bbeh
+    name: bbeh_shuffled_objects
+  - benchmark: bbeh
+    name: bbeh_time_arithmetic

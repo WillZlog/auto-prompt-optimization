@@ -1,0 +1,122 @@
+{
+  "alpha": 0.05,
+  "comparisons": [
+    {
+      "holm_adjusted_p_value": 0.2056884765625,
+      "method_a": "original",
+      "method_b": "human",
+      "n": 17,
+      "p_value": 0.0257110595703125,
+      "reject_at_0_05": false,
+      "statistic_w": 30.0,
+      "tied_rank_groups": 3,
+      "zero_differences": 2
+    },
+    {
+      "holm_adjusted_p_value": 0.14810943603515625,
+      "method_a": "original",
+      "method_b": "one_shot",
+      "n": 18,
+      "p_value": 0.01645660400390625,
+      "reject_at_0_05": false,
+      "statistic_w": 31.5,
+      "tied_rank_groups": 2,
+      "zero_differences": 1
+    },
+    {
+      "holm_adjusted_p_value": 0.128631591796875,
+      "method_a": "original",
+      "method_b": "ape",
+      "n": 17,
+      "p_value": 0.0128631591796875,
+      "reject_at_0_05": false,
+      "statistic_w": 25.0,
+      "tied_rank_groups": 0,
+      "zero_differences": 2
+    },
+    {
+      "holm_adjusted_p_value": 0.2882041931152344,
+      "method_a": "original",
+      "method_b": "opro",
+      "n": 19,
+      "p_value": 0.041172027587890625,
+      "reject_at_0_05": false,
+      "statistic_w": 44.5,
+      "tied_rank_groups": 2,
+      "zero_differences": 0
+    },
+    {
+      "holm_adjusted_p_value": 1.0,
+      "method_a": "human",
+      "method_b": "one_shot",
+      "n": 14,
+      "p_value": 0.3653564453125,
+      "reject_at_0_05": false,
+      "statistic_w": 37.5,
+      "tied_rank_groups": 3,
+      "zero_differences": 5
+    },
+    {
+      "holm_adjusted_p_value": 1.0,
+      "method_a": "human",
+      "method_b": "ape",
+      "n": 14,
+      "p_value": 0.1888427734375,
+      "reject_at_0_05": false,
+      "statistic_w": 31.0,
+      "tied_rank_groups": 4,
+      "zero_differences": 5
+    },
+    {
+      "holm_adjusted_p_value": 1.0,
+      "method_a": "human",
+      "method_b": "opro",
+      "n": 14,
+      "p_value": 0.8555908203125,
+      "reject_at_0_05": false,
+      "statistic_w": 49.5,
+      "tied_rank_groups": 3,
+      "zero_differences": 5
+    },
+    {
+      "holm_adjusted_p_value": 1.0,
+      "method_a": "one_shot",
+      "method_b": "ape",
+      "n": 12,
+      "p_value": 0.302734375,
+      "reject_at_0_05": false,
+      "statistic_w": 25.5,
+      "tied_rank_groups": 3,
+      "zero_differences": 7
+    },
+    {
+      "holm_adjusted_p_value": 1.0,
+      "method_a": "one_shot",
+      "method_b": "opro",
+      "n": 12,
+      "p_value": 0.5986328125,
+      "reject_at_0_05": false,
+      "statistic_w": 32.0,
+      "tied_rank_groups": 4,
+      "zero_differences": 7
+    },
+    {
+      "holm_adjusted_p_value": 1.0,
+      "method_a": "ape",
+      "method_b": "opro",
+      "n": 12,
+      "p_value": 0.25732421875,
+      "reject_at_0_05": false,
+      "statistic_w": 24.0,
+      "tied_rank_groups": 2,
+      "zero_differences": 7
+    }
+  ],
+  "mode": "task-average",
+  "multiple_testing": "Holm-Bonferroni across the ten method pairs",
+  "observations_per_method": 19,
+  "paired_observation_definition": "sum of the two target models' integer correct-answer counts per shared task",
+  "shared_tasks": 19,
+  "target_models": 2,
+  "test": "two-sided exact Wilcoxon signed-rank; zero differences omitted; tied absolute differences receive average ranks"
+}
